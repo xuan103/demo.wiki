@@ -21,7 +21,7 @@
         *   [2-4. 定制限制](#limits)
 
 *   [清理](#cleanup)
-*   [製作 CD 映像](#image)
+    *   [製作 CD 映像](#image)
         *   [3-1. 組裝文件系統](#assembling)
         *   [3-2. 測試 ISO ](#testing)
         *   [3-3. 將 ISO 刻錄到 USB ](#testing)
